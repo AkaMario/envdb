@@ -1,4 +1,8 @@
-# zed-db
+# envdb (antes zed-db)
+
+> English: [README.md](README.md). Además del visor, envdb incluye un **servidor MCP** (`envdb mcp`)
+> para que el Agente de Zed (o Claude Code, Cursor…) consulte tus bases de datos del `.env`;
+> la extensión de Zed está en `zed-extension/`.
 
 Abre la base de datos de cualquier proyecto **dentro de Zed** con un atajo.
 Lee el `.env` del proyecto, detecta el tipo de base de datos y abre un visor de tablas
