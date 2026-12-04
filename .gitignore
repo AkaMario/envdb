@@ -4,3 +4,5 @@ dist/
 .zed/
 zed-extension/target/
 zed-extension/extension.wasm
+mcp-publisher
+.mcpregistry_*
