@@ -1,0 +1,9 @@
+id = "envdb"
+name = "envdb"
+version = "0.1.0"
+schema_version = 1
+authors = ["Mario"]
+description = "MCP server that lets the Agent Panel browse and query the databases in your project's .env (PostgreSQL, MySQL, SQLite)"
+repository = "https://github.com/AkaMario/envdb"
+
+[context_servers.envdb]

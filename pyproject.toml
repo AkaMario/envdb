@@ -1,0 +1,40 @@
+[project]
+name = "envdb"
+version = "0.3.0"
+description = "MCP server and terminal viewer for the databases in your project's .env (PostgreSQL, MySQL, SQLite)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Mario" }]
+keywords = ["mcp", "database", "dotenv", "postgresql", "mysql", "sqlite", "zed", "tui"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Database :: Front-Ends",
+]
+requires-python = ">=3.10"
+dependencies = ["textual[syntax]>=8", "psycopg[binary]>=3.2", "mysql-connector-python>=9", "mcp>=2.3,<3"]
+
+[project.urls]
+Homepage = "https://github.com/AkaMario/envdb"
+Issues = "https://github.com/AkaMario/envdb/issues"
+
+[project.scripts]
+envdb = "zeddb.cli:main"
+zed-db = "zeddb.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["zeddb"]
+
+[tool.hatch.build.targets.sdist]
+include = ["zeddb", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.uv]
+# rebuild local installs (uv tool run --from <path>) when the code changes
+cache-keys = [{ file = "pyproject.toml" }, { file = "zeddb/**/*.py" }]

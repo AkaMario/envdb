@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AkaMario/envdb",
+  "title": "envdb",
+  "description": "Browse and query the databases in your project's .env (PostgreSQL, MySQL, SQLite). Read-only.",
+  "repository": { "url": "https://github.com/AkaMario/envdb", "source": "github" },
+  "version": "0.3.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "envdb",
+      "version": "0.3.0",
+      "runtimeHint": "uvx",
+      "transport": { "type": "stdio" },
+      "packageArguments": [{ "type": "positional", "value": "mcp" }],
+      "environmentVariables": [
+        { "name": "ENVDB_PROJECT", "description": "Project folder to scan for .env files (default: current directory)", "format": "filepath" },
+        { "name": "ENVDB_ALLOW_WRITES", "description": "Set to 1 to enable the execute_statement tool (writes). Off by default.", "format": "boolean" },
+        { "name": "ENVDB_MAX_ROWS", "description": "Maximum rows returned per call (default 500)", "format": "number" }
+      ]
+    }
+  ]
+}

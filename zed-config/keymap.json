@@ -1,0 +1,8 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-alt-d": ["task::Spawn", { "task_name": "zed-db: ver base de datos", "reveal_target": "dock" }]
+    }
+  }
+]

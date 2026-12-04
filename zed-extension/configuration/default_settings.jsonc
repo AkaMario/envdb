@@ -1,0 +1,4 @@
+{
+  // Everything is read-only unless you turn this on.
+  "allow_writes": false
+}
