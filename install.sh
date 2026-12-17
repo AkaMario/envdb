@@ -13,4 +13,4 @@ for f in tasks.json keymap.json; do
     cp zed-config/$f ~/.config/zed/$f
   fi
 done
-echo "Listo. En Zed: Ctrl+Alt+D, o 'task: spawn' -> 'zed-db: ver base de datos'."
+echo "Listo. En Zed: Ctrl+Alt+D, o 'task: spawn' -> 'envdb: ver base de datos'."

@@ -1,9 +1,9 @@
 [
   {
-    "label": "zed-db: ver base de datos",
+    "label": "envdb: ver base de datos",
     "command": "/home/muparela/.local/bin/zed-db",
     "cwd": "$ZED_WORKTREE_ROOT",
-    "use_new_terminal": true,
+    "use_new_terminal": false,
     "allow_concurrent_runs": false,
     "reveal": "always",
     "reveal_target": "dock",
